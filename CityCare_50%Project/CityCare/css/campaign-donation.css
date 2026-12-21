@@ -1,0 +1,28 @@
+
+.progress{
+    height:6px;
+    background:#edf1f6;
+    border-radius:20px;
+    overflow:hidden;
+    margin:6px 0
+}
+.progress span{
+    display:block;
+    height:100%;
+    background:var(--teal);
+    border-radius:20px
+}
+
+.progress{
+    height:6px;
+    background:#edf1f6;
+    border-radius:20px;
+    overflow:hidden;
+    margin:6px 0
+}
+.progress span{
+    display:block;
+    height:100%;
+    background:var(--teal);
+    border-radius:20px
+}

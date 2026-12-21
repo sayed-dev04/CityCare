@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>CityCare | Citizen & Complaint Management</title>
+        <link rel="stylesheet" href="../css/shared.css">
+        <link rel="stylesheet" href="../css/citizen.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+    <body class="module-inspection-page">
+        <header class="module-inspection-header">
+            <a href="../index.html" class="btn">← Open integrated CityCare</a>
+            <div>
+                <strong>CityCare — Citizen & Complaint Management</strong>
+                <small>Module owner: Md. Sayed Hasan</small>
+            </div>
+        </header>
+        <main class="content module-inspection">
+            <div class="welcome">
+                <div>
+                    <div class="eyebrow">Member module · inspectable HTML</div>
+                    <h1>Citizen & Complaint Management</h1>
+                    <p>Responsibility areas and inspectable interface structures.</p>
+                </div>
+            </div>
+            <article class="module-section">
+                <h2>Citizen profile</h2>
+                <section class="panel">
+                    <h2>Citizen Profile</h2>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label>Full name</label>
+                            <input autocomplete="name">
+                        </div>
+                        <div class="field">
+                            <label>Phone number</label>
+                            <input autocomplete="tel">
+                        </div>
+                        <div class="field full">
+                            <label>Address / Area</label>
+                            <input>
+                        </div>
+                    </div>
+                </section>
+            </article>
+<article class="module-section">
+    <h2>Submit complaints</h2>
+    <section class="panel">
+        <h2>Submit a Complaint</h2>
+        <form class="form-grid">
+            <div class="field">
+                <label>Complaint title</label>
+                <input required>
+            </div>
+            <div class="field">
+                <label>Category</label>
+                <select>
+                    <option>Road Maintenance</option>
+                    <option>Drainage</option>
+                    <option>Electricity</option>
+                    <option>Waste Management</option>
+                </select>
+            </div>
+            <div class="field full">
+                <label>Location</label>
+                <input required>
+            </div>
+            <div class="field full">
+                <label>Description</label>
+                <textarea required></textarea>
+            </div>
+        </form>
+    </section>
+</article>
+<article class="module-section">
+    <h2>My complaints & tracking</h2>
+    <section class="panel">
+        <h2>My Complaints & Tracking</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Complaint</th>
+                        <th>Department</th>
+                        <th>Status</th>
+                        <th>Timeline</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Complaint records</td>
+                        <td>Auto-routed</td>
+                        <td>Submitted / In Progress / Completed</td>
+                        <td>Submit → Review → Assign → Verify</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</article>
+<article class="module-section">
+    <h2>Citizen help requests</h2>
+    <section class="panel">
+        <h2>Citizen Help Requests</h2>
+        <form class="form-grid">
+            <div class="field">
+                <label>Request title</label>
+                <input>
+            </div>
+            <div class="field">
+                <label>Request type</label>
+                <select>
+                    <option>Work Request</option>
+                    <option>Support Request</option>
+                </select>
+            </div>
+            <div class="field full">
+                <label>Area and details</label>
+                <textarea></textarea>
+            </div>
+        </form>
+    </section>
+</article>
+</main>
+</body>
+</html>

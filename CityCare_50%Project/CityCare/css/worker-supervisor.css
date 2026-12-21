@@ -1,0 +1,32 @@
+
+.receipt{
+    border:1.5px dashed #8fa9cc;
+    background:#f8fbff;
+    padding:16px;
+    border-radius:10px
+}
+.receipt h3{
+    margin:0 0 10px;
+    color:var(--navy);
+    font-size:14.5px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between
+}
+.receipt-row{
+    display:flex;
+    justify-content:space-between;
+    padding:7px 0;
+    border-bottom:1px solid #e7edf5;
+    font-size:12px;
+    gap:12px
+}
+.receipt-row:last-child{border:0}
+.receipt-row span{
+    color:var(--muted);
+    font-weight:600
+}
+.receipt-row b{
+    color:var(--navy);
+    text-align:right
+}

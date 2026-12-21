@@ -1,0 +1,48 @@
+
+.ticket{
+    background:#fcfdff;
+    border:1px solid var(--line);
+    border-radius:11px;
+    padding:15px;
+    margin-bottom:12px;
+    transition:all .2s
+}
+.ticket:hover{
+    border-color:#c6d7eb;
+    box-shadow:0 4px 12px rgba(20,43,74,.05)
+}
+.ticket-top{
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    align-items:flex-start
+}
+.issue-card{
+    border:1px solid #f4d5a8;
+    background:#fffaf1;
+    border-radius:11px;
+    padding:13px;
+    margin:10px 0
+}
+.timeline{
+    border-left:2px solid #dcebf7;
+    margin:10px 0 5px 8px;
+    padding-left:16px
+}
+.event{
+    position:relative;
+    margin:0 0 14px;
+    font-size:12px
+}
+.event:before{
+    content:"";
+    position:absolute;
+    left:-22px;
+    top:3px;
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:var(--blue);
+    border:2px solid #fff;
+    box-shadow:0 0 0 2px #dcebf7
+}
